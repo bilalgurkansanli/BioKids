@@ -348,7 +348,7 @@ class Site:
             "author": self.author,
             "publisher": self.author,
             # The repository, BioKids in the author's own list of his work, and
-            # its pages on SourceForge, AlternativeTo and the Debian wiki.
+            # its pages on Wikidata, SourceForge, AlternativeTo and the Debian wiki.
             "sameAs": [s["repo"], s["work_id"], *s["listings"]],
         }
 

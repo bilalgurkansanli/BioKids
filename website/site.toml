@@ -24,6 +24,7 @@ work_id = "https://www.bilalgurkansanli.com/#work-biokids"
 # llms.txt. "BioKids" is also a children's app, a clothing brand and a
 # university project; these tell a search engine which one this site is.
 listings = [
+  "https://www.wikidata.org/wiki/Q142396311",
   "https://sourceforge.net/projects/biokids/",
   "https://alternativeto.net/software/biokids/about/",
   "https://wiki.debian.org/Derivatives/Census/BioKids",
