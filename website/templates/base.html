@@ -19,6 +19,9 @@
 {% endif %}
 <meta name="author" content="{{ site.author }}">
 <meta name="generator" content="BioKids website build.py">
+{% if page.kind == "home" %}
+<meta name="msvalidate.01" content="{{ site.bing_site_verification }}">
+{% endif %}
 <meta name="theme-color" content="#FBF7F2">
 <meta name="color-scheme" content="light">
 <meta name="format-detection" content="telephone=no">

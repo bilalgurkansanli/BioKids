@@ -43,6 +43,9 @@ iso_mirror_host = "SourceForge"
 apt_url = "https://apt.biokids.bilalgurkansanli.com"
 # The archive key, as README.md and debian/biokids-archive-keyring.asc have it.
 key_fingerprint = "F6A4 D652 8690 1EE0 99A1  095A 793E 458A 5F17 E9B0"
+# Bing Webmaster Tools' ownership check (msvalidate.01), on the home pages.
+# Google needs none: the owner's Search Console domain property covers the site.
+bing_site_verification = "A6558465A16CA40DDF3016E6B9E0097C"
 # security.txt must say when it stops being true (RFC 9116); renew yearly.
 security_txt_expires = "2027-10-31T00:00:00Z"
 
