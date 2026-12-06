@@ -347,8 +347,9 @@ class Site:
             "audience": {"@type": "Audience", "audienceType": t["audience"]},
             "author": self.author,
             "publisher": self.author,
-            # The repository, and BioKids in the author's own list of his work.
-            "sameAs": [s["repo"], s["work_id"]],
+            # The repository, BioKids in the author's own list of his work, and
+            # its pages on SourceForge, AlternativeTo and the Debian wiki.
+            "sameAs": [s["repo"], s["work_id"], *s["listings"]],
         }
 
     def source_code(self) -> dict[str, Any]:
@@ -648,6 +649,7 @@ class Site:
             f"- Contact and support: {s['email']}",
             f"- Download: {s['iso_url']} (the same file on {s['iso_mirror_host']}: {s['iso_mirror_url']})",
             f"- Release notes and signed checksums: {s['release_url']}",
+            f"- Also listed on: {', '.join(s['listings'])}",
             "- Languages: Turkish and English (the site: Turkish at /, English at /en/)",
             "",
         ]
